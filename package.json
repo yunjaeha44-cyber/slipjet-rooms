@@ -1,0 +1,13 @@
+{
+  "name": "slipjet-rooms",
+  "version": "31.0.0",
+  "description": "SLIPJET 친구 대전 방 서버",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "start": "node start.mjs"
+  }
+}
